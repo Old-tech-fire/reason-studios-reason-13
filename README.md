@@ -66,3 +66,4 @@ Many common MIDI keyboards are auto-detected, and others can be mapped manually 
 Reason and Reason Studios are trademarks of Reason Studios AB. This page is an informational quick-start for the Windows release and is not affiliated with or endorsed by the vendor.
 
 <!-- m:db5dc31a7f -->
+
